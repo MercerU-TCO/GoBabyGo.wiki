@@ -2,7 +2,15 @@ This wiki contains the information used by people developing content for the Go 
 
 # Go Baby Go Documentation Overview
 
-THe 
+The Go Baby Go Documentation is organized as:
+
+* Common Tips and Information
+    * Construction tools and tips
+    * Parts and supplies (with sources and part numbers)
+* Car Model-Specific Information
+    * **Basic Car Assembly** <br>Based in the information provided by the assembly manual that comes with the car, the information in this section will clarify and simplify where possible the construction where possible and identify the steps to skip or ignore because they will be modified in the next section.
+    * **Common Adaptations** <br>Describes how to adapt controls and electronics to accommodate the target users.
+    * **Customization Gallery** <br>A gallery of adaptations applied to this car model to serve as a source of ideas for future cars.
 
 
 # Go Baby Go Program Overview
