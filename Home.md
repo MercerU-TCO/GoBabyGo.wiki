@@ -1,20 +1,27 @@
-This wiki contains the information used by people developing content for the Go Baby Go project.
+Contributions to this project are funneled through the fork at https://github.com/rbwatson/GoBabyGo/
 
-# Go Baby Go Documentation Overview
+If you want to contribute to the Go Baby Go! documentation:
 
-The Go Baby Go Documentation is organized as:
+# Getting ready to contribute
 
-* Common Tips and Information
-    * Construction tools and tips
-    * Parts and supplies (with sources and part numbers)
-* Car Model-Specific Information
-    * **Basic Car Assembly** <br>Based in the information provided by the assembly manual that comes with the car, the information in this section will clarify and simplify where possible the construction where possible and identify the steps to skip or ignore because they will be modified in the next section.
-    * **Common Adaptations** <br>Describes how to adapt controls and electronics to accommodate the target users.
-    * **Customization Gallery** <br>A gallery of adaptations applied to this car model to serve as a source of ideas for future cars.
+1. Go to [https://github.com/rbwatson/GoBabyGo/](https://github.com/rbwatson/GoBabyGo/) and fork the repo into your GitHub account.
+1. In your forked repo, set the settings to publish the **/docs** folder of the **master** branch. 
+    1. You should be able to open the current project from the documentation link shown in the settings tab.
+    1. If you DO NOT see the documentation or the link address in the settings, **STOP**  and fix that before you continue.
+1. If you see your copy of the documentation in gethub.io, then you're ready to continue.
 
+# Making a contribution
 
-# Go Baby Go Program Overview
+After you create or modify the files that you want to contribute to the project:
 
-Go Baby Go is a project designed to adapt toy electric cars (e.g. _Power Wheels_) for use by children with impairments that might otherwise prevent them from using these cars. In addition to enabling these children to enjoy an electric car, the mobility these cars afford often provides the ability for these children to socialize with other children who are more mobile. 
+1. Send you pull request to [https://github.com/rbwatson/GoBabyGo/](https://github.com/rbwatson/GoBabyGo/)
+1. If it looks good, it will be merged into the staging project at [https://rbwatson.github.io/GoBabyGo/](https://rbwatson.github.io/GoBabyGo/)
+1. If there's a problem, the pull request will be declined with a comment to help you fix it. After you fix it repeat the steps in this section.
 
-This [YouTube video by the program's creator](https://www.youtube.com/watch?v=qcZtW18WgtE) contains additional information about how the program began.
+# DISCLAIMER
+
+**You're welcome to fork this repo, but pull requests send to this repo will be declined.**
+
+# Thank you
+
+Thank you for your interest in the project!
